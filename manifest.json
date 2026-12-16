@@ -1,0 +1,26 @@
+{
+  "name": "시니어 세무·건보·연금 절세 플래너",
+  "short_name": "시니어절세PWA",
+  "description": "공신력 있는 세법·건강보험·국민연금 기준 기반 노년층 절세 진단, AI 상담 및 공공 API 안내 PWA",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "lang": "ko-KR",
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
